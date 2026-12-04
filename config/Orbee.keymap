@@ -70,10 +70,10 @@
 
         layer_1 {
             bindings = <
-&kp N1              &kp N2            &kp N3                    &kp N4                &kp N5                                   &kp N6            &kp N7             &kp N8     &kp N9         &kp N0
-&kp LC(LEFT_ARROW)  &kp LC(UP_ARROW)  &kp LC(RIGHT_ARROW)       &kp LC(B)             &kp LC(LS(LA(LG(O))))  &trans    &trans  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp EQUAL  &kp MINUS      &kp SEMICOLON
-&kp LEFT_SHIFT      &kp LG(T)         &none                     &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &trans    &trans  &kp LS(GRAVE)     &kp GRAVE          &kp SQT    &kp BACKSLASH  &kp RIGHT_SHIFT
-&none               &none             &kp LS(LC(LG(NUMBER_4)))  &kp LS(LG(N4))        &none                  &none     &mo 3   &kp LG(SPACE)                                                  &trans
+&kp N1              &kp N2            &kp N3                    &kp N4          &kp N5                                   &kp N6            &kp N7             &kp N8     &kp N9         &kp N0
+&kp LC(LEFT_ARROW)  &kp LC(UP_ARROW)  &kp LC(RIGHT_ARROW)       &kp LC(B)       &kp LC(LS(LA(LG(O))))  &trans    &trans  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp EQUAL  &kp MINUS      &kp SEMICOLON
+&kp LEFT_SHIFT      &none             &kp LA(D)                 &kp LA(G)       &none                  &trans    &trans  &kp LS(GRAVE)     &kp GRAVE          &kp SQT    &kp BACKSLASH  &kp RIGHT_SHIFT
+&none               &none             &kp LS(LC(LG(NUMBER_4)))  &kp LS(LG(N4))  &none                  &none     &mo 3   &kp LG(SPACE)                                                  &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_BRI_DN C_BRI_UP>;
@@ -92,10 +92,10 @@
 
         layer_3 {
             bindings = <
-&kp F1       &kp F2          &kp F3      &kp F4        &kp F5                                &kp COLON     &kp KP_N7        &kp KP_N8        &kp KP_N9  &kp KP_EQUAL
-&kp F6       &kp F7          &kp F8      &kp F9        &kp F10       &none           &trans  &kp KP_SLASH  &kp KP_N4        &kp KP_N5        &kp KP_N6  &kp KP_ASTERISK
-&none        &none           &none       &kp F11       &kp F12       &none           &trans  &kp KP_MINUS  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_N3  &kp KP_PLUS
-&bootloader  &studio_unlock  &bt BT_CLR  &bt BT_SEL 2  &bt BT_SEL 1  &bt BT_SEL 0    &trans  &kp KP_N0                                                  &kp KP_DOT
+&none        &none           &none  &none         &none                                 &none  &none  &none  &none  &none
+&none        &none           &none  &none         &none         &none           &trans  &none  &none  &none  &none  &none
+&none        &none           &none  &none         &none         &none           &trans  &none  &none  &none  &none  &bt BT_CLR
+&bootloader  &studio_unlock  &none  &bt BT_SEL 2  &bt BT_SEL 1  &bt BT_SEL 0    &trans  &none                       &bt BT_CLR_ALL
             >;
 
             sensor-bindings = <&scroll_up_down>;
@@ -116,7 +116,7 @@
             bindings = <
 &none           &none         &kp LC(LG(N))  &kp LS(LEFT_BRACKET)  &none                                           &kp COLON      &kp KP_N7        &kp KP_N8  &kp KP_N9  &kp KP_EQUAL
 &kp LEFT_WIN    &none         &kp LEFT_ALT   &mkp MB1              &mkp MB2               &trans           &trans  &kp KP_DIVIDE  &kp KP_NUMBER_4  &kp KP_N5  &kp KP_N6  &kp KP_MULTIPLY
-&kp LEFT_SHIFT  &none         &none          &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &trans           &trans  &kp KP_MINUS   &kp KP_N1        &kp KP_N2  &kp KP_N3  &kp KP_PLUS
+&kp LEFT_SHIFT  &none         &kp LG(T)      &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &trans           &trans  &kp KP_MINUS   &kp KP_N1        &kp KP_N2  &kp KP_N3  &kp KP_PLUS
 &bt BT_SEL 2    &bt BT_SEL 1  &bt BT_SEL 0   &kp LCTRL             &kp ENTER              &kp BACKSPACE    &none   &kp KP_N0                                             &kp KP_DOT
             >;
 
